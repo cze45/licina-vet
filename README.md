@@ -13,7 +13,7 @@ Ako sajt bude na GitHub-u: Connect to Git, Framework preset = None, Build comman
 
 ## Posle izmene CSS-a ili JS-a
 
-Povećaj broj u `styles.css?v=3` / `main.js?v=3` u `index.html`, inače posetioci do 10 minuta vide stari stil.
+Povećaj broj u `styles.css?v=4` / `main.js?v=4` u `index.html`, inače posetioci do 10 minuta vide stari stil.
 
 ## Kad domen bude poznat
 
