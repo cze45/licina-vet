@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# DOMEN: kad domen bude poznat, zameni i otkomentariši
-# Sitemap: https://DOMEN/sitemap.xml
+Sitemap: https://www.drlicinavet.rs/sitemap.xml

@@ -15,12 +15,6 @@ Ako sajt bude na GitHub-u: Connect to Git, Framework preset = None, Build comman
 
 Povećaj broj u `styles.css?v=4` / `main.js?v=4` u `index.html`, inače posetioci do 10 minuta vide stari stil.
 
-## Kad domen bude poznat
+## Domen
 
-Pretraži `DOMEN` u `index.html`, `robots.txt` i `sitemap.xml`:
-- zameni `https://DOMEN` pravim domenom,
-- otkomentariši `canonical`, `og:url`, `og:image` u `<head>`,
-- dodaj `url` i `image` u JSON-LD (napomena stoji odmah ispod njega),
-- otkomentariši `Sitemap:` liniju u `robots.txt`.
-
-Ne dodavati `aggregateRating` u JSON-LD.
+Domen je `https://www.drlicinavet.rs` (apex `drlicinavet.rs` preusmerava na www). Upisan je u `canonical`, `og:url`, `og:image` i JSON-LD u `index.html`, u `robots.txt` i `sitemap.xml`. Pri promeni domena izmeni sva ta mesta.
