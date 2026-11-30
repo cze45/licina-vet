@@ -13,7 +13,7 @@ Ako sajt bude na GitHub-u: Connect to Git, Framework preset = None, Build comman
 
 ## Posle izmene CSS-a ili JS-a
 
-Povećaj broj u `styles.css?v=4` / `main.js?v=4` u `index.html`, inače posetioci do 10 minuta vide stari stil.
+Povećaj broj u `styles.css?v=4` / `main.js?v=4` u `index.html`, inače posetioci vide stari stil: `vercel.json` kešira `styles.css` i `main.js` godinu dana, a slike u `assets/` 30 dana (pri zameni slike promeni joj ime).
 
 ## Domen
 
